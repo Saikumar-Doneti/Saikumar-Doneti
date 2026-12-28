@@ -1,16 +1,16 @@
 <div align="center">
 
-# Hey Everyone 👋, I'm Sai Kumar Doneti
+# Hey Everyone 👋, I'm Aditya Jaiswal
 
-### DevSecOps & Cloud Engineer · DevOps Engineer
+### DevOps & Cloud Engineer · Educator · DevOps Shack
 
 <a href="https://www.youtube.com/@devopsshack">
-  <img src="https://img.shields.io/youtube/channel/subscribers/UC1XLb_DoX2eNWGKjkh2epwA?style=for-the-badge&logo=youtube&label=DevOps%20Shack&color=FF0000" alt="DevOps Engineer YouTube subscribers" />
+  <img src="https://img.shields.io/youtube/channel/subscribers/UC1XLb_DoX2eNWGKjkh2epwA?style=for-the-badge&logo=youtube&label=DevOps%20Shack&color=FF0000" alt="DevOps Shack YouTube subscribers" />
 </a>
-<a href="https://github.com/Saikumar-Doneti/Saikumar-Doneti.git>
+<a href="https://github.com/jaiswaladi246">
   <img src="https://img.shields.io/github/followers/jaiswaladi246?style=for-the-badge&logo=github&label=Followers" alt="GitHub followers" />
 </a>
-<a href="www.linkedin.com/in/saikumar-doneti">
+<a href="https://linkedin.com/in/adityajaiswal7">
   <img src="https://img.shields.io/badge/LinkedIn-Aditya%20Jaiswal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 <a href="https://instagram.com/devopsshack">
@@ -26,7 +26,7 @@
 ---
 
 <div align="center">
-  <img width="100%" src="https://github.com/Saikumar-Doneti/Saikumar-Doneti/edit/main/Banner1.png" alt="DevOps Engineer Banner" />
+  <img width="100%" src="https://raw.githubusercontent.com/jaiswaladi246/jaiswaladi246/main/Banner1.png" alt="DevOps Shack Banner" />
 </div>
 
 ---
@@ -34,19 +34,19 @@
 ## 👨‍💻 About Me
 
 <p>
-  <img src="https://img.shields.io/badge/Name-Aditya%20Jaiswal-1f6feb?style=for-the-badge" alt="Name: Sai Kumar Doneti" />
-  <img src="https://img.shields.io/badge/Experience-4%2B%20Years-2ea44f?style=for-the-badge" alt="Experience: 4+ Years" />
+  <img src="https://img.shields.io/badge/Name-Aditya%20Jaiswal-1f6feb?style=for-the-badge" alt="Name: Aditya Jaiswal" />
+  <img src="https://img.shields.io/badge/Experience-7%2B%20Years-2ea44f?style=for-the-badge" alt="Experience: 7+ Years" />
   <img src="https://img.shields.io/badge/Location-India-ff9933?style=for-the-badge" alt="Location: India" />
 </p>
 
 <p>
   <img src="https://img.shields.io/badge/Role-DevOps%20%26%20Cloud%20Engineer-6f42c1?style=for-the-badge" alt="Role: DevOps and Cloud Engineer" />
-  <img src="https://img.shields.io/badge/Brand-DevOps%20Shack-e4405f?style=for-the-badge" alt="Brand: DevOps Engineer" />
+  <img src="https://img.shields.io/badge/Brand-DevOps%20Shack-e4405f?style=for-the-badge" alt="Brand: DevOps Shack" />
 </p>
 
-I am a passionate **DevOps and Cloud Engineer from India** with over **4 years of experience** in cloud infrastructure, automation, CI/CD, DevSecOps and modern software delivery.
+I am a passionate **DevOps and Cloud Engineer from India** with over **7 years of experience** in cloud infrastructure, automation, CI/CD, DevSecOps and modern software delivery.
 
-Alongside my corporate IT career, I run **DevOps Engineer**, where I create practical tutorials, production-grade projects and technical content to help engineers learn DevOps through real implementation.
+Alongside my corporate IT career, I run **DevOps Shack**, where I create practical tutorials, production-grade projects and technical content to help engineers learn DevOps through real implementation.
 
 ### Currently Working On
 
@@ -63,7 +63,7 @@ Alongside my corporate IT career, I run **DevOps Engineer**, where I create prac
 
 - 👨‍💻 Projects: [github.com/jaiswaladi246](https://github.com/jaiswaladi246)
 - 💬 Ask me about **DevOps, DevSecOps, AWS, Azure, Kubernetes and CI/CD**
-- 🎥 YouTube: [DevOps Engineer](https://www.youtube.com/@devopsshack)
+- 🎥 YouTube: [DevOps Shack](https://www.youtube.com/@devopsshack)
 - 📧 Email: [office@devopsshack.com](mailto:office@devopsshack.com)
 
 ---
@@ -99,7 +99,7 @@ Alongside my corporate IT career, I run **DevOps Engineer**, where I create prac
 
 ## `$ devopsshack --content`
 
-At **DevOps Engineer**, I create content about:
+At **DevOps Shack**, I create content about:
 
 ```text
 ├── Linux and Shell Scripting
@@ -118,7 +118,7 @@ At **DevOps Engineer**, I create content about:
 
 <p align="center">
   <a href="https://www.youtube.com/@devopsshack">
-    <img src="https://img.shields.io/badge/Watch%20DevOps%20Shack-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch DevOps Engineer on YouTube" />
+    <img src="https://img.shields.io/badge/Watch%20DevOps%20Shack-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch DevOps Shack on YouTube" />
   </a>
 </p>
 
