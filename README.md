@@ -25,9 +25,8 @@
 
 ---
 
-<div align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/jaiswaladi246/jaiswaladi246/main/Banner1.png" alt="DevOps Shack Banner" />
-</div>
+<img width="100%" src="https://raw.githubusercontent.com/Saikumar-Doneti/Saikumar-Doneti/main/Banner1.png" alt="Sai Kumar Doneti - DevOps Engineer Banner" />
+
 
 ---
 
